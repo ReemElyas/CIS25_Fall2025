@@ -1,2 +1,2 @@
-The Week_3.cpp file includes the variables "itemName", "quantity" and cost. It asks for users to input an item name (when running the program in terminal, my item was "jeans")
+The Week_3.cpp file includes the variables "itemName", "quantity" and "cost". It asks for users to input an item name (when running the program in terminal, my item was "jeans")
 then asks for a quantity (I inputted the value: 2). Finally, it asks for the price of the item (I set my price to "70"). The program will calculate the total price of the item(s) inputted and will output the total in the final line: "Total cost for " << itemName << " is: $" << (quantity * cost) << endl;"
